@@ -1,0 +1,6 @@
+[package]
+name = "guestbook_contract"
+version = "0.0.1"
+
+[addresses]
+guestbook_contract = "0x0"
